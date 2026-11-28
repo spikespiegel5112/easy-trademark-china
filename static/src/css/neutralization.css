@@ -1,0 +1,111 @@
+h1,
+h2,
+h3,
+ul,
+ol {
+  margin-top: 0;
+  margin-bottom: 0; }
+
+.neutralization {
+  font-family: 'Inter-Regular'; }
+  .neutralizationbody {
+    margin: 0;
+    font-family: 'Inter-Regular'; }
+  .neutralization .media span {
+    font-size: 0; }
+  .neutralization .row {
+    margin-left: 0;
+    margin-right: 0; }
+  .neutralization .footer {
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    border-top: 0; }
+  .neutralization input,
+  .neutralization textarea {
+    outline: none; }
+  .neutralization input[type="file"] {
+    display: none; }
+  .neutralization h1 {
+    font-size: 40px;
+    color: #001b46;
+    font-family: 'Cabin-Semibold'; }
+    .neutralization h1 p {
+      font-size: 40px;
+      color: #001b46;
+      opacity: 1;
+      font-family: 'Cabin-Semibold'; }
+  .neutralization h2 {
+    font-size: 20px;
+    color: #211e17;
+    font-family: 'Cabin-Medium'; }
+    .neutralization h2.center {
+      text-align: center; }
+    .neutralization h2 p {
+      font-size: 20px;
+      color: #211e17;
+      font-family: 'Cabin-Medium';
+      opacity: 1; }
+  .neutralization h3 {
+    font-size: 24px;
+    color: #211e17;
+    font-family: 'Cabin-Medium'; }
+    .neutralization h3.center {
+      text-align: center; }
+    .neutralization h3 p {
+      font-size: 24px;
+      color: #211e17;
+      opacity: 1;
+      font-family: 'Cabin-Medium'; }
+  .neutralization p {
+    font-size: 16px;
+    color: #211e17;
+    font-family: 'Inter-Regular'; }
+    .neutralization p:last-child {
+      margin-bottom: 0; }
+  .neutralization a {
+    color: #211e17;
+    font-family: 'Inter-Medium'; }
+    .neutralization a:hover {
+      text-decoration: none; }
+    .neutralization a label {
+      cursor: pointer; }
+  .neutralization label {
+    margin-bottom: 0;
+    font-family: 'Inter-Regular';
+    font-weight: lighter; }
+  .neutralization .common_button_itema,
+  .neutralization .common_button_item a {
+    color: #fff; }
+  .neutralization .common_button_item:hover.empty a {
+    color: #fff; }
+  .neutralization .common_button_item.step a {
+    color: #192e4b; }
+  .neutralization .common_button_item.text a {
+    color: #001b46; }
+  .neutralization .common_button_item.icon a {
+    color: #001b46; }
+  .neutralization .common_link_item {
+    color: #C59D51; }
+    .neutralization .common_link_itema {
+      color: #C59D51; }
+    .neutralization .common_link_item:hover a {
+      text-decoration: underline; }
+  .neutralization .navbar-nav li a {
+    padding-top: 0;
+    padding-bottom: 0;
+    background-color: transparent; }
+  .neutralization ul,
+  .neutralization ol {
+    padding: 0; }
+
+@media screen and (min-width: 768px) {
+  .neutralization {
+    margin: 0; } }
+
+@media screen and (max-width: 768px) {
+  .neutralization .row {
+    margin-left: 0;
+    margin-right: 0; }
+  .neutralization h1 {
+    font-size: 28px; } }

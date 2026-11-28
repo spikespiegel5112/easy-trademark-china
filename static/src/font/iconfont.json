@@ -1,0 +1,128 @@
+{
+  "id": "1440858",
+  "name": "easyTradeChina",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "340207",
+      "name": "menu",
+      "font_class": "menu",
+      "unicode": "e6db",
+      "unicode_decimal": 59099
+    },
+    {
+      "icon_id": "1517569",
+      "name": "点点",
+      "font_class": "tridots",
+      "unicode": "e653",
+      "unicode_decimal": 58963
+    },
+    {
+      "icon_id": "4306692",
+      "name": "arrow down",
+      "font_class": "arrowforward",
+      "unicode": "e605",
+      "unicode_decimal": 58885
+    },
+    {
+      "icon_id": "5387479",
+      "name": "叹号",
+      "font_class": "exclamation",
+      "unicode": "eae1",
+      "unicode_decimal": 60129
+    },
+    {
+      "icon_id": "6884689",
+      "name": "搜索",
+      "font_class": "magnifier",
+      "unicode": "e629",
+      "unicode_decimal": 58921
+    },
+    {
+      "icon_id": "9923450",
+      "name": "pdf",
+      "font_class": "pdf",
+      "unicode": "e9c7",
+      "unicode_decimal": 59847
+    },
+    {
+      "icon_id": "10310811",
+      "name": "trash",
+      "font_class": "trash",
+      "unicode": "e652",
+      "unicode_decimal": 58962
+    },
+    {
+      "icon_id": "10322038",
+      "name": "loading-solid",
+      "font_class": "loading",
+      "unicode": "e60e",
+      "unicode_decimal": 58894
+    },
+    {
+      "icon_id": "11117604",
+      "name": "icon-world-black",
+      "font_class": "world",
+      "unicode": "e600",
+      "unicode_decimal": 58880
+    },
+    {
+      "icon_id": "11203978",
+      "name": "info icon2",
+      "font_class": "information",
+      "unicode": "e601",
+      "unicode_decimal": 58881
+    },
+    {
+      "icon_id": "11217134",
+      "name": "arrow down",
+      "font_class": "arrowback",
+      "unicode": "eae2",
+      "unicode_decimal": 60130
+    },
+    {
+      "icon_id": "11232448",
+      "name": "Rejected arrow",
+      "font_class": "annotatearrow",
+      "unicode": "e602",
+      "unicode_decimal": 58882
+    },
+    {
+      "icon_id": "11232449",
+      "name": "Validate",
+      "font_class": "ok",
+      "unicode": "e603",
+      "unicode_decimal": 58883
+    },
+    {
+      "icon_id": "11232450",
+      "name": "Rejected",
+      "font_class": "cross",
+      "unicode": "e604",
+      "unicode_decimal": 58884
+    },
+    {
+      "icon_id": "11259748",
+      "name": "arrow down",
+      "font_class": "arrowup",
+      "unicode": "eae3",
+      "unicode_decimal": 60131
+    },
+    {
+      "icon_id": "11259749",
+      "name": "arrow down",
+      "font_class": "arrowdown",
+      "unicode": "eae4",
+      "unicode_decimal": 60132
+    },
+    {
+      "icon_id": "11288357",
+      "name": "组 1106",
+      "font_class": "quotationleft",
+      "unicode": "e606",
+      "unicode_decimal": 58886
+    }
+  ]
+}

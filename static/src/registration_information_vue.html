@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="ch">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
+    <title>Trademark China</title>
+    <link rel="stylesheet" href="css/druple.css" />
+    <link rel="stylesheet" href="css/neutralization.css" />
+    <link rel="stylesheet" href="assets/reset.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/elementui.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/registration.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+    <link rel="stylesheet" href="css/media_query.css" />
+    <link rel="stylesheet" href="css/chosen_modified.css" />
+    <link rel="stylesheet" href="assets/swiper/swiper.min.css" />
+    <link rel="stylesheet" href="css/menu.css" />
+    <link rel="stylesheet" href="font/iconfont.css" />
+
+
+</head>
+
+<body class="neutralization">
+
+    <el-row id='app' class="common_main_container registration_information_container" v-cloak>
+        <div class="common_header_container">
+            <div class="common_header_wrapper">
+                <div class="left">
+                    <div class="common_logo_item">
+                        <a href="index_homepage.html">
+                            <img src="images/common/logo_black_00000.png" alt="">
+                        </a>
+                    </div>
+                    <div class="navigation">
+                        <ul>
+                            <li class="active"><a href="index_homepage.html">HOME</a></li>
+                            <li><a href="index_ourservice.html">OUR SERVICES</a></li>
+                            <li><a href="index_process.html">PROCESS</a></li>
+                            <li><a href="registration_contactus.html">REGISTRATION</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="right">
+                    <div class="searchbar">
+                        <input type="text" placeholder="Enter a case number..." />
+                        <a class="iconfont icon-magnifier"></a>
+                    </div>
+                    <div class="common_dropmenu_wrapper languageswitcher">
+                        <div class="language-switcher-language-url block block-language block-language-blocklanguage-interface"
+                            id="block-languageswitcher-2" role="navigation">
+                            <ul class="links">
+                                <li hreflang="en" data-drupal-link-system-path="<front>" class="en is-active"><a
+                                        href="/" class="language-link is-active" hreflang="en"
+                                        data-drupal-link-system-path="<front>">English</a></li>
+                                <li hreflang="fr" data-drupal-link-system-path="<front>" class="fr"><a href="/fr"
+                                        class="language-link" hreflang="fr"
+                                        data-drupal-link-system-path="<front>">French</a></li>
+                            </ul>
+                        </div>
+                        <span class="icon iconfont icon-world"></span>
+                        <div class="common_select_item">
+                            <a id="dLabel" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                                class="title">
+                                <label for="">English</label>
+                                <span class="iconfont icon-arrowdown"></span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="dLabel">
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="common_mobileheader_container">
+            <div class="main row">
+                <div class="col_18">
+                    <div class="common_logo_item">
+                        <a href="index_homepage.html">
+                            <img src="images/common/logo_black_00000.png" alt="">
+                        </a>
+                    </div>
+                </div>
+                <div class="col_6 alignright">
+                    <a class="search iconfont icon-magnifier"> </a>
+                    <a class="menu iconfont icon-menu"> </a>
+                </div>
+
+            </div>
+            <div class="searchbar">
+                <div class="row">
+                    <div class="col_19">
+                        <div class="main row">
+                            <span class="iconfont icon-magnifier"></span>
+                            <input type="text" placeholder="Registration number" />
+                        </div>
+                    </div>
+                    <div class="col_5 center">
+                        <a class="common_button_item text cancel">Cancel</a>
+                    </div>
+                </div>
+            </div>
+            <nav class="common_menu_wrapper menu-wrap">
+                <div class="main">
+                    <div class="header">
+                        <div class="common_logo_item">
+                            <a href="index_homepage.html">
+                                <img src="images/common/logo_black_00000.png" alt="">
+                            </a>
+                        </div>
+                        <a class="iconfont icon-cross close"></a>
+                    </div>
+                    <ul>
+                        <li class="active"><a href="index_homepage.html">HOME</a></li>
+                        <li><a href="index_ourservice.html">OUR SERVICES</a></li>
+                        <li><a href="index_process.html">PROCESS</a></li>
+                        <li><a href="registration_contactus.html">REGISTERATION</a></li>
+                    </ul>
+                    <div class="footer">
+                        <div class="common_dropmenu_wrapper languageswitcher">
+                            <span class="icon iconfont icon-world"></span>
+                            <div class="common_select_item dropup">
+                                <a id="dLabel" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                                    class="title">
+                                    <label for="">English</label>
+                                    <span class="iconfont icon-arrowdown"></span>
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="dLabel">
+                                    <!-- <li data-lang="en">
+                                                    <a>English</a>
+                                                </li>
+                                                <li data-lang="fr">
+                                                    <a>France</a>
+                                                </li> -->
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div class="common_loading_wrapper" v-cloak>
+            <div class="content">
+                <label>Loading...</label>
+                <span class="iconfont icon-loading"></span>
+            </div>
+        </div>
+        <el-row class="common_main_wrapper" v-cloak>
+
+            <div class="common_step_wrapper">
+                <label class="title">TRADEMARK PURCHASE</label>
+                <div class="main">
+                    <ul>
+                        <li class="finished">
+                            <div class="content">
+                                <div class="number">
+                                    <span>
+                                        <i class="iconfont icon-ok"></i>
+                                    </span>
+                                </div>
+                                <label>PACKAGE</label>
+                            </div>
+
+                        </li>
+                        <li class="active">
+                            <div class="content">
+                                <div class="number">
+                                    <span>2</span>
+                                </div>
+                                <label>INFORMATION</label>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="content">
+                                <div class="number">
+                                    <span>3</span>
+                                </div>
+                                <label>VALIDATION</label>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="content">
+                                <div class="number">
+                                    <span>4</span>
+                                </div>
+                                <label>PAYMENT</label>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <el-form label-position="top" :model='formData' :rules='rules' ref='infomationForm'>
+                <el-row class="wrapper formitem_wrapper">
+                    <div class="content">
+                        <el-row>
+                            <el-col span='24'>
+                                <h2 class="title">Enter your information</h2>
+                                <div class="form_wrapper common_form_wrapper">
+
+
+
+                                    <el-form-item label="Name of the trademark applicant" prop='name'>
+                                        <el-input v-model='formData.name'></el-input>
+                                    </el-form-item>
+                                    <el-form-item label="Your address" prop='address'>
+                                        <el-input v-model='formData.address'></el-input>
+                                    </el-form-item>
+                                    <el-row gutter='20'>
+                                        <el-col span='12'>
+                                            <el-form-item label="Zip code" prop='zipCode'>
+                                                <el-input v-model='formData.zipCode'></el-input>
+                                            </el-form-item>
+                                        </el-col>
+                                        <el-col span='12'>
+                                            <el-form-item label="City" prop='city'>
+                                                <el-input v-model='formData.city'></el-input>
+                                            </el-form-item>
+                                        </el-col>
+                                    </el-row>
+
+                                    <el-row gutter='20'>
+                                        <el-col span='24'>
+                                            <el-form-item label="Select your country" prop='country'>
+                                                <el-select v-model='formData.country'>
+                                                    <el-option v-for='item in countryDictionary' :label='item.name'
+                                                        :value='item.id'>
+                                                    </el-option>
+                                                </el-select>
+                                            </el-form-item>
+                                        </el-col>
+                                    </el-row>
+
+                                    <el-form-item label="Your phone number" prop='phone'>
+                                        <el-input v-model='formData.phone'></el-input>
+                                    </el-form-item>
+                                    <el-form-item label="Your email address" prop='email'>
+                                        <el-input v-model='formData.email'></el-input>
+                                    </el-form-item>
+
+                                    <el-form-item
+                                        label="ID document for the applicant (passport, certificate of incorporation, etc.)"
+                                        prop='idDocument'>
+                                        <div class="ccommon_uploadbutton_item mobile">
+                                            <el-upload :action="fileUploaderRequest" :on-preview="handlePreview"
+                                                :on-remove="handleRemove" :before-remove="beforeRemove" multiple
+                                                :limit="3" :on-exceed="handleExceed" :file-list="fileList1"
+                                                :headers='uploadHeaders' v-model='formData.idDocument'>
+                                                <el-button class='common_button_item' size="mini" type="primary">Upload
+                                                </el-button>
+                                            </el-upload>
+                                        </div>
+
+
+                                    </el-form-item>
+
+                                </div>
+                            </el-col>
+                        </el-row>
+
+
+                        <el-row>
+                            <div class="common_info_item long">
+                                <div class="content">
+                                    <span class="iconfont icon-information"></span>
+                                    <label>Passport for an individual, K-bis for a company</label>
+                                </div>
+
+                            </div>
+                        </el-row>
+                    </div>
+                </el-row>
+
+                <el-row class="wrapper formitem_wrapper background1">
+                    <div class="content">
+                        <div class="form_wrapper common_form_wrapper">
+                            <el-row>
+                                <el-col span='24'>
+                                    <el-form-item label="Name of the brand" prop='brandName'>
+                                        <el-input v-model='formData.brandName'></el-input>
+                                    </el-form-item>
+                                    <el-form-item label="Name of the brand in Chinese" prop='brandNameChs'>
+                                        <el-input v-model='formData.brandNameChs'></el-input>
+                                    </el-form-item>
+                                </el-col>
+                            </el-row>
+
+                            <el-row>
+                                <el-col span='24'>
+                                    <div class="common_info_item long">
+                                        <div class="content">
+                                            <span class="iconfont icon-information"></span>
+                                            <label>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam ornare
+                                                ipsum ligula, vitae hendrerit urna pretium vel.</label>
+                                        </div>
+
+                                    </div>
+                                </el-col>
+
+                            </el-row>
+
+
+
+                            <el-row>
+                                <ul class="common_deposit_wrapper">
+                                    <li v-bind:class="{active:index===depositActiveIndex}"
+                                        v-for='(item, index) in depositList' @click='chooseDeposit(index)'>
+                                        <a>
+                                            <span>
+                                                <img :src="item.iconUrl" />
+                                            </span>
+                                            <p>
+                                                <label>{{item.name}}</label>
+                                            </p>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </el-row>
+                            <el-row gutter='20'>
+                                <el-col span='24'>
+                                    <el-form-item prop='brandImages'>
+                                        <div class="ccommon_uploadbutton_item mobile">
+                                            <el-upload :action="fileUploaderRequest" :on-preview="handlePreview"
+                                                :on-remove="handleRemove" :before-remove="beforeRemove" multiple
+                                                :limit="3" :on-exceed="handleExceed" :file-list="fileList1"
+                                                v-model='formData.brandImages'>
+                                                <el-button class='common_button_item' size="mini" type="primary">Upload
+                                                </el-button>
+
+                                            </el-upload>
+
+                                        </div>
+                                    </el-form-item>
+                                    <div class="common_info_item long">
+                                        <div class="content">
+                                            <span class="iconfont icon-information"></span>
+                                            <label>Format: JPG, PNG, TIFF under 2M</label>
+                                        </div>
+
+                                    </div>
+                                </el-col>
+
+                            </el-row>
+
+                            <el-row>
+                                <ul class="common_filelist_wrapper">
+                                    <li>
+                                        <label class="name">3D_image1.png</label>
+                                        <a class="trash iconfont icon-trash"></a>
+                                    </li>
+                                    <li>
+                                        <label class="name">3D_image1.png</label>
+                                        <a class="trash iconfont icon-trash"></a>
+                                    </li>
+                                    <li>
+                                        <label class="name">3D_image1.png</label>
+                                        <a class="trash iconfont icon-trash"></a>
+                                    </li>
+                                </ul>
+                            </el-row>
+                        </div>
+
+                    </div>
+                </el-row>
+                <el-row class="wrapper formitem_wrapper">
+                    <el-row class='content'>
+                        <p>Select brand class</p>
+                        <el-row :gutter="20">
+                            <el-col span='24'>
+                                <el-form-item>
+                                    <a class="common_link_item">Download class list</a>
+                                    <div class="common_info_item">
+                                        <div class="content">
+                                            <span class="iconfont icon-information"></span>
+                                            <label>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam ornare
+                                                ipsum
+                                                ligula, vitae hendrerit urna pretium vel.</label>
+                                        </div>
+                                    </div>
+                                </el-form-item>
+                            </el-col>
+                        </el-row>
+
+                        <el-row class="class_wrapper" v-for='(item1, index1) in formData.classList'>
+                            <el-form-item :label="'Class '+(index1+1)" :prop="'classList.'+index1+'.classType'"
+                                :rules='rules.classRules[index1]' class='classtype'>
+
+                                <el-row>
+                                    <el-col span='24' class='selection_item'>
+                                        <el-select v-model='formData.classList[index1].classType'
+                                            placeholder="Please choose" class="long" @change='chooseClass(index1)'>
+                                            <el-option v-for='item in classDictionary' :label='item.name'
+                                                :value='item.id'>
+                                            </el-option>
+                                        </el-select>
+                                        <el-button class="delete" @click='deleteClass(index1)' type="text">
+                                            <i class="iconfont icon-trash"></i>
+                                        </el-button>
+                                    </el-col>
+                                </el-row>
+
+                            </el-form-item>
+                            <el-row class="productsofclass">
+                                <el-form-item :label="'Products of Class '+(index1+1)" required>
+                                    <el-form-item v-for='(item2, index2) in item1.productsList'
+                                        :prop="'classList.'+index1+'.productsList.'+index2+'.id'"
+                                        :rules='rules.productsOfClassRules[index2]' class='classselection'>
+                                        <el-row>
+                                            <el-col span='24' class="selection_item">
+                                                <el-select v-model='formData.classList[index1].productsList[index2].id'
+                                                    placeholder="Please choose" class="long">
+                                                    <el-option
+                                                        v-for='item in getProductionList(formData.classList[index1].classType)'
+                                                        :label='item.name' :value='item.id'>
+                                                    </el-option>
+                                                </el-select>
+                                                <el-button class="delete" @click='deleteProduct(index1, index2)'
+                                                    type="text">
+                                                    <i class="iconfont icon-trash"></i>
+                                                </el-button>
+                                            </el-col>
+
+                                        </el-row>
+
+                                    </el-form-item>
+                                    <el-button class='common_button_item long mobile' type='empty'
+                                        @click='addProduct(index1)'>
+                                        Add product{{item1.productsList.length>=10?'(+5$)':''}}</el-button>
+                                </el-form-item>
+                            </el-row>
+
+                        </el-row>
+
+                        <el-row>
+                            <el-button class='common_button_item mobile' size='mini' type='primary' @click='addClass'>
+                                Add
+                                class
+                                + (+200$)
+                            </el-button>
+                        </el-row>
+                    </el-row>
+                </el-row>
+                <el-row class="wrapper formitem_wrapper background1">
+                    <div class="content">
+                        <el-row>
+                            <el-form-item>
+                                <el-checkbox label="Priority right application" name="type" v-model='priorityRightFlag'
+                                    @change='checkPriority'></el-checkbox>
+                                <div class="common_info_item">
+                                    <div class="content">
+                                        <span class="iconfont icon-information"></span>
+                                        <label>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam ornare
+                                            ipsum
+                                            ligula,
+                                            vitae hendrerit urna pretium vel.</label>
+                                    </div>
+
+                                </div>
+                            </el-form-item>
+                        </el-row>
+                        <el-row v-if='priorityRightFlag'>
+                            <el-row>
+                                <el-form-item label="Copy of original application documents" prop='originalApplyDoc'>
+                                    <div class="ccommon_uploadbutton_item mobile">
+                                        <el-upload action="fileUploaderRequest" :on-preview="handlePreview"
+                                            :on-remove="handleRemove" :before-remove="beforeRemove" multiple :limit="3"
+                                            :on-exceed="handleExceed" :file-list="fileList1"
+                                            v-model='formData.originalApplyDoc'>
+                                            <el-button class='common_button_item' size="mini" type="primary">Upload
+                                            </el-button>
+                                        </el-upload>
+                                    </div>
+                                    <div class="common_info_item">
+                                        <div class="content">
+                                            <span class="iconfont icon-information"></span>
+                                            <label>Certified by the original foreign trademark registration office with
+                                                information of original application country, priority date and applicati
+                                                on
+                                                number</label>
+                                        </div>
+
+                                    </div>
+                                </el-form-item>
+
+                            </el-row>
+                            <el-row>
+                                <el-form-item label="Exhibition certificate" prop='exhibitionCertificate'>
+                                    <div class="ccommon_uploadbutton_item mobile">
+                                        <el-upload action="https://jsonplaceholder.typicode.com/posts/"
+                                            :on-preview="handlePreview" :on-remove="handleRemove"
+                                            :before-remove="beforeRemove" multiple :limit="3" :on-exceed="handleExceed"
+                                            :file-list="fileList1" v-model='formData.exhibitionCertificate'>
+                                            <el-button class='common_button_item' size="mini" type="primary">Upload
+                                            </el-button>
+
+                                        </el-upload>
+                                    </div>
+
+                                    <div class="common_info_item">
+                                        <div class="content">
+                                            <span class="iconfont icon-information"></span>
+                                            <label>Certified by the original foreign trademark registration office with
+                                                information of original application country, priority date and applicati
+                                                on
+                                                number</label>
+                                        </div>
+
+                                    </div>
+                                </el-form-item>
+                            </el-row>
+                        </el-row>
+
+                    </div>
+                </el-row>
+
+                <el-row>
+                    <div class="common_stepoperation_wrapper center">
+                        <div class="common_button_item step">
+                            <a href="registration_choosepackage.html">
+                                <span class="iconfont icon-arrowback"></span>
+                                <label>PREVIOUS STEP</label>
+                            </a>
+                        </div>
+
+                        <div class="common_button_item step active">
+                            <a @click='submit'>
+                                <label>NEXT STEP</label>
+                                <span class="iconfont icon-arrowforward"></span>
+                            </a>
+                        </div>
+                    </div>
+                </el-row>
+
+            </el-form>
+        </el-row>
+        </div>
+
+        <div class="common_footer_container">
+            <div class="common_footer_wrapper">
+                <div class="main">
+                    <div class="logo">
+                        <span></span>
+                        <p>File, renew or protect your trademark with EASYTRADEMARKCHINA.com</p>
+                    </div>
+                    <nav>
+                        <ul>
+                            <li>
+                                <a>Home</a>
+                            </li>
+                            <li>
+                                <a>Our services</a>
+                            </li>
+                            <li>
+                                <a>Process</a>
+                            </li>
+                            <li>
+                                <a>Registration</a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <nav>
+                        <ul>
+                            <li>
+                                <a>Contact</a>
+                            </li>
+                            <li>
+                                <a>Terms and conditions</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="copyright">
+                    <p>© Copyright 2019 EASYCHINATRADEMARK / All rights reserved</p>
+                </div>
+            </div>
+        </div>
+
+
+</body>
+<script src="assets/jquery-3.4.1.min.js"></script>
+
+
+<script src="assets/vue/vue.min.js"></script>
+<script src="assets/element/index.js"></script>
+
+<script src="js/index.js"></script>
+<script src="js/infomation.js"></script>
+
+</html>

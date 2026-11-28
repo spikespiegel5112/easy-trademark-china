@@ -1,0 +1,243 @@
+@import "settings.scss";
+
+@font-face {
+    font-family: "Cabin-SemiBold";
+    font-style: normal;
+    font-weight: 100;
+    font-display: swap;
+    src: url("../font/text/Cabin-SemiBold.ttf") format("ttf"), url("../font/text/Cabin-SemiBold.woff2") format("woff2");
+}
+
+* {
+    font-family: 'Cabin-SemiBold';
+}
+
+.pdf_main_container {
+    width: 100%;
+
+    .pdf_main_wrapper {
+        margin: 0 auto;
+        width: 830px;
+
+        .header_table_wrapper {
+
+
+
+            .title {
+                padding: 0 0 0 30px;
+            }
+
+            table {
+                width: 100%;
+
+                tr {
+                    border-bottom: 1px solid rgba(227, 227, 227, 0.4);
+                    text-align: left;
+                }
+
+                thead {
+                    tr {
+                        th {
+                            padding: 10px 0 10px 10px;
+                            text-align: left;
+                            font-size: 14px;
+                            background-color: #99b2d6;
+                            color: #fff;
+                            border: 3px solid #fff;
+                        }
+                    }
+                }
+
+                tbody {
+                    tr {
+                        td {
+                            padding: 10px 0 30px 10px;
+                            min-width: 0;
+                            vertical-align: middle;
+                            font-size: 14px;
+                            background-color: #f8fafd;
+
+
+
+                        }
+                    }
+                }
+
+
+            }
+        }
+
+        .content_table_wrapper {
+            margin: 45px 0 0 0;
+            width: 100%;
+            border-radius: 3px;
+
+            .title {
+                padding: 0 0 0 30px;
+            }
+
+            table {
+                width: 100%;
+
+                tr {
+                    border-bottom: 1px solid rgba(227, 227, 227, 0.4);
+                    text-align: left;
+                }
+
+                thead {
+                    tr {
+                        th {
+                            padding: 11px 0;
+                            text-align: left;
+                            font-size: 14px;
+                            opacity: 0.6;
+                            border-bottom: 1px solid #000;
+
+                            &:last-child {
+                                text-align: right;
+                            }
+                        }
+                    }
+                }
+
+                tbody {
+                    tr {
+                        td {
+                            padding: 11px 0;
+                            min-width: 0;
+                            vertical-align: middle;
+                            font-size: 14px;
+                            border-top: 1px solid #ddd;
+
+                            &:last-child {
+                                text-align: right;
+                            }
+                        }
+                    }
+                }
+
+
+            }
+        }
+
+        .logo_warapper {
+            width: 100%;
+            height: 200px;
+
+            .logo {}
+        }
+
+        .header {
+            margin: 0 0 30px 0;
+            font-size: 0;
+
+            .specification {
+                display: inline-block;
+                width: 50%;
+                font-size: 16px;
+                vertical-align: top;
+            }
+
+            .serialnumber {
+                display: inline-block;
+                width: 50%;
+                font-size: 23px;
+                text-align: right;
+                vertical-align: top;
+                color: $pdf_blue;
+            }
+        }
+
+        .main_wrapper {
+            width: 100%;
+
+            .maincontent {
+                display: inline-block;
+                width: 600px;
+
+                .detail_wrapper {
+                    margin: 100px 0 0 0;
+
+                    .pdf_summerize_wrapper {
+                        // float: right;
+                    }
+
+                    .rules_wrapper {
+                        overflow: hidden;
+                        .title {
+                            margin: 30px 0;
+                        }
+
+                        ul {
+                            padding: 0 0 0 20px;
+
+                            li {
+                                list-style: disc;
+                            }
+                        }
+                    }
+                }
+            }
+
+            .sidebar {
+                display: inline-block;
+                padding: 0 0 0 35px;
+                width: 190px;
+                vertical-align: top;
+
+                .address {
+                    margin: 0 0 45px 0;
+                    font-size: 12px;
+                    color: $pdf_blue;
+
+                    p {
+                        margin: 0 0 15px 0;
+
+                        &.city {
+                            color: #fbb27c;
+                        }
+                    }
+                }
+            }
+        }
+
+        .pdf_summerize_wrapper {
+            margin: 30px 0;
+            width: 100%;
+            text-align: right;
+
+            ul {
+                display: inline-block;
+                width: 260px;
+
+                li {
+                    font-size: 0;
+                    border-top: 1px solid #ccc;
+                    height: 35px;
+                    line-height: 35px;
+
+                    &:first-child {
+                        border-top: 1px solid #000;
+                    }
+                    &:last-child {
+                        border-top: 1px solid #000;
+                    }
+
+                    label {
+                        display: inline-block;
+                        width: 180px;
+                        font-size: 16px;
+                        text-align: left;
+                    }
+
+                    span {
+                        display: inline-block;
+                        width: 80px;
+                        font-size: 16px;
+                        text-align: right;
+                    }
+                }
+            }
+        }
+    }
+}

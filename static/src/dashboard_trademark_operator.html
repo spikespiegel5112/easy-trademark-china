@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ch">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"/>
+  <title>Trademark China</title>
+  <link rel="stylesheet" href="css/druple.css" />
+  <link rel="stylesheet" href="css/neutralization.css" />
+  <link rel="stylesheet" href="assets/reset.css" />
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/elementui.css" />
+  <link rel="stylesheet" href="css/index.css" />
+  <link rel="stylesheet" href="css/registration.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/media_query.css" />
+  <link rel="stylesheet" href="css/chosen_modified.css" />
+  <link rel="stylesheet" href="assets/swiper/swiper.min.css" />
+  <link rel="stylesheet" href="css/menu.css" />
+  <link rel="stylesheet" href="font/iconfont.css" />
+</head>
+
+<body class="neutralization">
+
+  <div class="common_main_container dashboard_main_container dashboard_trademarkoperator_container" id='app'>
+    <div class="common_header_container">
+      <div class="common_header_wrapper">
+        <div class="common_logo_item">
+          <a href="index_homepage.html">
+            <img src="images/common/logo_black_00000.png" alt="">
+          </a>
+        </div>
+        <div class="navigation">
+          <ul>
+            <li class="active"><a href="index_homepage.html">HOME</a></li>
+            <li><a href="index_ourservice.html">OUR SERVICES</a></li>
+            <li><a href="index_process.html">PROCESS</a></li>
+            <li><a href="registration_contactus.html">REGISTRATION</a></li>
+          </ul>
+        </div>
+        <div class="searchbar">
+          <input type="text" placeholder="Enter a case number..." />
+          <a class="iconfont icon-magnifier"></a>
+        </div>
+        <div class="common_dropmenu_wrapper languageswitcher">
+                        <span class="icon iconfont icon-world"></span>
+                        <div class="common_select_item dropup">
+                            <a id="dLabel" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                                class="title">
+                                <label for="">English</label>
+                                <span class="iconfont icon-arrowdown"></span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="dLabel">
+                                <li data-lang="en">
+                                    <a>English</a>
+                                </li>
+                                <li data-lang="fr">
+                                    <a>France</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+      </div>
+    </div>
+    <div class="common_mobileheader_container">
+      <div class="main row">
+        <div class="col_18">
+          <div class="common_logo_item">
+            <a href="index_homepage.html">
+              <img src="images/common/logo_black_00000.png" alt="">
+            </a>
+          </div>
+        </div>
+        <div class="col_6">
+          <a class="search iconfont icon-magnifier"> </a>
+          <a class="menu iconfont icon-menu"> </a>
+        </div>
+
+      </div>
+      <div class="searchbar">
+        <div class="row">
+          <div class="col_19">
+            <div class="main row">
+              <span class="iconfont icon-magnifier"></span>
+              <input type="text" placeholder="Registration number" />
+            </div>
+          </div>
+          <div class="col_5 center">
+            <a class="common_button_item plain cancel">Cancel</a>
+          </div>
+        </div>
+      </div>
+      <nav class="common_menu_wrapper menu-wrap">
+        <div class="main">
+          <div class="header">
+            <div class="common_logo_item">
+              <a href="index_homepage.html">
+                <img src="images/common/logo_black_00000.png" alt="">
+              </a>
+            </div>
+            <a class="iconfont icon-cross close"></a>
+          </div>
+          <ul>
+            <li class="active"><a href="index_homepage.html">HOME</a></li>
+            <li><a href="index_ourservice.html">OUR SERVICES</a></li>
+            <li><a href="index_process.html">PROCESS</a></li>
+            <li><a href="registration_contactus.html">REGISTERATION</a></li>
+          </ul>
+          <div class="footer">
+            <div class="common_dropmenu_wrapper languageswitcher">
+                        <span class="icon iconfont icon-world"></span>
+                        <div class="common_select_item dropup">
+                            <a id="dLabel" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                                class="title">
+                                <label for="">English</label>
+                                <span class="iconfont icon-arrowdown"></span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="dLabel">
+                                <li data-lang="en">
+                                    <a>English</a>
+                                </li>
+                                <li data-lang="fr">
+                                    <a>France</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <div class="common_main_wrapper">
+      <div class="header">
+        <div class="left">TRADEMARK APPLICATION DASHBOARD</div>
+      </div>
+      <div class="wrapper information">
+        <div class="row">
+          <div class="col_18">
+            <h2>General informations</h2>
+          </div>
+          <div class="col_6 alignright status">
+            <label>Status</label>
+            <div class="common_tag_item empty round yellow">
+              <label>in progress</label>
+            </div>
+          </div>
+        </div>
+        <ul>
+          <li>
+            <div class="content">
+              <ul>
+                <li>
+                  <label>Applicant Name</label>
+                  <p>Elon Musk</p>
+                </li>
+                <li>
+                  <label>Brand Name</label>
+                  <p>Tesla</p>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="content">
+              <ul>
+                <li>
+                  <label>Address</label>
+                  <p>430 2nd Street Wilmington, MA 01887 United Kingdom</p>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="content">
+              <ul>
+                <li>
+                  <label>Phone number</label>
+                  <p>15457633312</p>
+                </li>
+                <li>
+                  <label>Email address</label>
+                  <p>elonmusk@tesla.com</p>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="content">
+              <ul>
+                <li>
+                  <label>Case number</label>
+                  <p><strong>234684738</strong></p>
+                </li>
+                <li>
+                  <label>Created</label>
+                  <p>07 June 2019</p>
+                </li>
+              </ul>
+
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="wrapper">
+        <h2>General</h2>
+        <div class="common_responsesivetable_wrapper generaltable_wrapper">
+          <div class="tableheader">
+            <ul>
+              <li></li>
+              <li>Process step</li>
+              <li>Date</li>
+              <li>Status</li>
+              <li>File</li>
+              <li></li>
+            </ul>
+          </div>
+
+          <div class="tablebody">
+            <ul>
+              <li>
+                <div class="common_status_item green">
+                  <span class="iconfont icon-ok"></span>
+                </div>
+              </li>
+              <li>Power of attorney</li>
+              <li>JJ/MM/AAAA</li>
+              <li>
+                <div class="common_tag_item yellow round empty">
+                  <label for="">NEED TO BE SIGNED</label>
+                </div>
+              </li>
+              <li>
+                <div class="common_link_item">
+                  <a>File name.pdf</a>
+                </div>
+              </li>
+              <li class="operation right">
+                <div class="content">
+                  <div class="common_button_item little">
+                    <a>Download</a>
+                  </div>
+                </div>
+
+                <div class="trigger">
+                  <div class="common_button_item icon">
+                    <a>
+                      <span class="iconfont icon-tridots"></span>
+                    </a>
+                  </div>
+                </div>
+              </li>
+            </ul>
+            <ul>
+              <li>
+                <div class="common_status_item green">
+                  <span class="iconfont icon-ok"></span>
+                </div>
+              </li>
+              <li>Invoice</li>
+              <li>JJ/MM/AAAA</li>
+              <li>
+                <div class="common_tag_item green round empty">
+                  <label for="">DONE</label>
+                </div>
+              </li>
+              <li>
+                <div class="common_link_item">
+                  <a>File name.pdf</a>
+                </div>
+              </li>
+              <li class="operation right">
+                <div class="content">
+                  <div class="common_button_item little">
+                    <a>Download</a>
+                  </div>
+                </div>
+                <div class="trigger">
+                  <div class="common_button_item icon">
+                    <a>
+                      <span class="iconfont icon-tridots"></span>
+                    </a>
+                  </div>
+                </div>
+              </li>
+            </ul>
+            <ul>
+              <li>
+                <div class="common_status_item green">
+                  <span class="iconfont icon-ok"></span>
+                </div>
+              </li>
+              <li>Chinese character logo</li>
+              <li>JJ/MM/AAAA</li>
+              <li>
+                <div class="common_tag_item green round empty">
+                  <label for="">DONE</label>
+                </div>
+              </li>
+              <li>
+                <div class="common_link_item">
+                  <a>File name.pdf</a>
+                </div>
+              </li>
+              <li class="operation right">
+                <div class="content">
+                  <div class="common_button_item little">
+                    <a>Download</a>
+                  </div>
+                </div>
+                <div class="trigger">
+                  <div class="common_button_item icon">
+                    <a>
+                      <span class="iconfont icon-tridots"></span>
+                    </a>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrapper classestable_wrapper">
+        <h2>Classes</h2>
+        <div class="class_wrapper">
+          <div class="description row">
+            <div class="col_12 left">Class 5 Pharmaceuticals</div>
+            <div class="col_12 right"><label>Receipt number: </label>EZ987621AD</div>
+          </div>
+          <div class="common_responsesivetable_wrapper generaltable_wrapper">
+            <div class="tableheader">
+              <ul>
+                <li></li>
+                <li>Process step</li>
+                <li>Date</li>
+                <li>Status</li>
+                <li></li>
+              </ul>
+            </div>
+
+            <div class="tablebody">
+              <ul>
+                <li>
+                  <div class="common_status_item green">
+                    <span class="iconfont icon-ok"></span>
+                  </div>
+                </li>
+                <li>Power of attorney</li>
+                <li>JJ/MM/AAAA</li>
+                <li>
+                  <div class="common_statusselect_item yellow">
+                    <a id="dLabel" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="title">
+                      IN PROGRESS
+                      <span class="iconfont icon-arrowdown"></span>
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="dLabel">
+                      <li class="validated">
+                        <a>Validated</a>
+                      </li>
+                      <li class="rejected">
+                        <a>Rejected</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="operation right">
+                  <div class="content">
+                    <div class="common_button_item little disabled">
+                      <a>Upload Receipt</a>
+                    </div>
+                    <div class="common_form_item ">
+                      <input type="text" placeholder="Receipt number">
+                    </div>
+                    <div class="common_button_item little disabled">
+                      <a>Save</a>
+                    </div>
+                  </div>
+                  <div class="trigger">
+                    <div class="common_button_item icon">
+                      <a>
+                        <span class="iconfont icon-tridots"></span>
+                      </a>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+              <ul>
+                <li>
+                  <div class="common_status_item empty">
+                    <span></span>
+                  </div>
+                </li>
+                <li class="unavailable">Official Journal publication</li>
+              </ul>
+              <ul>
+                <li>
+                  <div class="common_status_item empty">
+                    <span></span>
+                  </div>
+                </li>
+                <li class="unavailable">Address validation</li>
+              </ul>
+              <ul>
+                <li>
+                  <div class="common_status_item empty">
+                    <span></span>
+                  </div>
+                </li>
+                <li class="unavailable">Delivery</li>
+                <li class="operation right">
+                  <div class="content">
+                    <div class="common_form_item ">
+                      <input type="text" placeholder="DHL Number">
+                    </div>
+                    <div class="common_button_item little disabled">
+                      <a>Save</a>
+                    </div>
+                  </div>
+                  <div class="trigger">
+                    <div class="common_button_item icon">
+                      <a>
+                        <span class="iconfont icon-tridots"></span>
+                      </a>
+                    </div>
+                  </div>
+
+
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="productlist">
+            <div class="row">
+              <div class="col_2">
+                <label>Products:</label>
+              </div>
+              <div class="col_22">
+                <ul>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                </ul>
+              </div>
+            </div>
+            <div class="line"></div>
+          </div>
+        </div>
+
+        <div class="class_wrapper">
+          <div class="description row">
+            <div class="col_12 left">Class 5 Pharmaceuticals</div>
+            <div class="col_12 right"><label>Receipt number: </label>EZ987621AD</div>
+          </div>
+          <div class="common_responsesivetable_wrapper generaltable_wrapper">
+            <div class="tableheader">
+              <ul>
+                <li></li>
+                <li>Process step</li>
+                <li>Date</li>
+                <li>Status</li>
+                <li></li>
+              </ul>
+            </div>
+
+            <div class="tablebody">
+              <ul>
+                <li>
+                  <div class="common_status_item red">
+                    <span class="iconfont icon-cross"></span>
+                  </div>
+                </li>
+                <li>Power of attorney</li>
+                <li>JJ/MM/AAAA</li>
+                <li>
+                  <div class="common_statusselect_item yellow">
+                    <a id="dLabel" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                      IN PROGRESS
+                      <span class="iconfont icon-arrowdown"></span>
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="dLabel">
+                      <li class="validated">
+                        <a>Validated</a>
+                      </li>
+                      <li class="rejected">
+                        <a>Rejected</a>
+                      </li>
+                    </ul>
+                  </div>
+
+                </li>
+                <li class="operation right">
+                  <div class="content">
+                    <div class="common_button_item little disabled">
+                      <a>Upload Receipt</a>
+                    </div>
+                    <div class="common_form_item ">
+                      <input type="text" placeholder="Receipt number">
+                    </div>
+                    <div class="common_button_item little disabled">
+                      <a>Save</a>
+                    </div>
+                  </div>
+                  <div class="trigger">
+                    <div class="common_button_item icon">
+                      <a>
+                        <span class="iconfont icon-tridots"></span>
+                      </a>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+              <ul class="rejection">
+                <li>
+                  <div class="common_status_item red text">
+                    <span class="iconfont icon-annotatearrow"></span>
+                  </div>
+                </li>
+                <li class="cause">
+                  <div class="row gutter">
+                    <div class="title">
+                      Cause of rejection
+                    </div>
+                    <div class="content">
+                      <p class="explanation">Having direct reference to the quality, main raw materials, function, use,
+                        weight, quantity or other features of the goods in respect of which the trademark is used</p>
+                    </div>
+                  </div>
+                </li>
+
+              </ul>
+              <ul>
+                <li>
+                  <div class="common_status_item empty">
+                    <span></span>
+                  </div>
+                </li>
+                <li class="unavailable">Official Journal publication</li>
+              </ul>
+              <ul>
+                <li>
+                  <div class="common_status_item empty">
+                    <span></span>
+                  </div>
+                </li>
+                <li class="unavailable">Address validation</li>
+              </ul>
+              <ul>
+                <li>
+                  <div class="common_status_item empty">
+                    <span></span>
+                  </div>
+                </li>
+                <li class="unavailable">Delivery</li>
+                <li class="operation right">
+                  <div class="content">
+                    <div class="common_form_item ">
+                      <input type="text" placeholder="DHL Number">
+                    </div>
+                    <div class="common_button_item little disabled">
+                      <a>Save</a>
+                    </div>
+                  </div>
+                  <div class="trigger">
+                    <div class="common_button_item icon">
+                      <a>
+                        <span class="iconfont icon-tridots"></span>
+                      </a>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="productlist">
+            <div class="row">
+              <div class="col_2">
+                <label>Products:</label>
+              </div>
+              <div class="col_22">
+                <ul>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                  <li class="common_tag_item">305 - Almond oil</li>
+                </ul>
+              </div>
+            </div>
+            <div class="line"></div>
+          </div>
+        </div>
+
+
+      </div>
+      <div class="footer">
+        <p>You want to apply for another Trademark reearch of Trademark registration ?</p>
+        <div class="common_button_item empty little">
+          <a>Select a plan</a>
+        </div>
+      </div>
+    </div>
+    <div class="common_footer_container">
+      <div class="common_footer_wrapper">
+        <div class="main">
+          <div class="logo">
+            <span></span>
+            <p>File, renew or protect your trademark with EASYTRADEMARKCHINA.com</p>
+          </div>
+          <nav>
+            <ul>
+              <li>
+                <a>Home</a>
+              </li>
+              <li>
+                <a>Our services</a>
+              </li>
+              <li>
+                <a>Process</a>
+              </li>
+              <li>
+                <a>Registration</a>
+              </li>
+            </ul>
+          </nav>
+          <nav>
+            <ul>
+              <li>
+                <a>Contact</a>
+              </li>
+              <li>
+                <a>Terms and conditions</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <div class="copyright">
+          <p>© Copyright 2019 EASYCHINATRADEMARK / All rights reserved</p>
+        </div>
+      </div>
+    </div>
+    <div class="common_modal_container valiadteinformation">
+      <div class="main">
+        <div class="header row">
+          <div class="col_23">
+            <h2>Choose cause of rejection</h2>
+          </div>
+          <div class="col_1">
+            <a class="common_button_item icon little close">
+              <span class="iconfont icon-cross"></span>
+            </a>
+          </div>
+          <div class="common_button_item icon little close back">
+            <a>
+              <span class="iconfont icon-arrowback"></span>
+            </a>
+          </div>
+        </div>
+        <div class="content">
+          <div class="form_wrapper common_form_wrapper causeofrejection_wrapper">
+            <el-form label-position="top" :model='formData' :rules='rules' ref='valiadteinformation'>
+              <el-row>
+                <el-col span='24'>
+                  <div class="form_wrapper common_form_wrapper">
+                    <el-form-item label="" prop='causeOfRejection'>
+                      <el-radio-group v-model="formData.causeOfRejection">
+                        <el-radio :label="1">
+                          <span>Violation of China regulations</span>
+                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam ornare ipsum ligula, vitae
+                            hendrerit urna pretium vel. Sed hendrerit massa ut tellus lacinia iaculis.</p>
+                        </el-radio>
+                        <el-radio :label="2">
+                          <span>Lack or prominence</span>
+                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam ornare ipsum ligula, vitae
+                            hendrerit urna pretium vel. Sed hendrerit massa ut tellus lacinia iaculis.</p>
+                        </el-radio>
+                        <el-radio :label="3">
+                          <span>Prior similar or identical trademarks filed or registered before yours</span>
+                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam ornare ipsum ligula, vitae
+                            hendrerit urna pretium vel. Sed hendrerit massa ut tellus lacinia iaculis.</p>
+                        </el-radio>
+                        <el-radio :label="4">
+                          <span>Violation of China regulations</span>
+                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam ornare ipsum ligula, vitae
+                            hendrerit urna pretium vel. Sed hendrerit massa ut tellus lacinia iaculis.</p>
+                        </el-radio>
+                        <el-radio :label="5">
+                          <span>Lack or prominence</span>
+                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam ornare ipsum ligula, vitae
+                            hendrerit urna pretium vel. Sed hendrerit massa ut tellus lacinia iaculis.</p>
+                        </el-radio>
+                        <el-radio :label="6">
+                          <!-- <spaN>Violation of China regulations</spaN> -->
+                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam ornare ipsum ligula, vitae
+                            hendrerit urna pretium vel. Sed hendrerit massa ut tellus lacinia iaculis.</p>
+                        </el-radio>
+                        <el-radio :label="7">
+                          <span>Other rejection cause</span>
+                          <p></p>
+                        </el-radio>
+                      </el-radio-group>
+                    </el-form-item>
+
+
+                  </div>
+                </el-col>
+              </el-row>
+              <div class="submit">
+                <div class="row">
+                  <div class="col_24 alignright">
+                    <el-button class="common_button_item" @click='close'>CANCEL</el-button>
+                    <el-button class="common_button_item" type="primary" @click='submit'>SEND</el-button>
+                  </div>
+                </div>
+              </div>
+            </el-form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+<script src="assets/jquery-3.4.1.min.js"></script>
+<script src="assets/bootstrap/bootstrap.min.js"></script>
+<script src="assets/vue/vue.min.js"></script>
+<script src="assets/element/index.js"></script>
+
+<script src="js/index.js"></script>
+
+</html>

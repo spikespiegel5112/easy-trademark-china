@@ -1,0 +1,26 @@
+.DS_Store
+node_modules/
+trash/
+old/
+misc/
+backend/util/database.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+test/unit/coverage
+test/e2e/reports
+selenium-debug.log
+
+# Editor directories and files
+.idea
+.dist
+.vscode
+.vs
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.tar
+
+package-lock.json
