@@ -4,9 +4,9 @@
       <div class="common_header_wrapper">
         <div class="left">
           <div class="common_logo_item">
-            <a href="index_homepage.html">
+            <router-link to="/">
               <img src="@/assets/images/common/logo_black_00000.png" alt="" />
-            </a>
+            </router-link>
           </div>
           <div class="navigation">
             <ul>
