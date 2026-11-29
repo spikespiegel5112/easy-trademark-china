@@ -1,0 +1,433 @@
+@use './settings.scss' as *;
+
+.dashboard_main_container {
+  width: 100%;
+  background-color: $background1;
+
+  .common_main_wrapper {
+    margin: 0 auto;
+    width: 1100px;
+    overflow: hidden;
+  }
+
+  .header {
+    margin: 50px 0 30px 0;
+    font-size: 0;
+
+    div {
+      font-size: 15px;
+    }
+
+    .left {
+      display: inline-block;
+      width: 50%;
+      text-align: left;
+    }
+
+    .right {
+      display: inline-block;
+      width: 50%;
+      text-align: right;
+    }
+
+    .registrationnumber {
+      font-family: 'Cabin-Bold';
+
+      label {
+        opacity: 0.6;
+      }
+
+      span {
+        margin: 0 0 0 5px;
+        display: inline-block;
+        color: $gold;
+      }
+    }
+  }
+
+  .footer {
+    padding: 0 0 40px 0;
+    text-align: right;
+
+    p {
+      padding: 0 0 10px 0;
+      font-size: 12px;
+      color: $primary_black;
+      opacity: 0.6;
+    }
+  }
+
+  .wrapper {
+    margin: 0 0 50px 0;
+
+    h2 {
+      margin: 0 0 25px 0;
+    }
+
+    .description {
+      margin: 8px 0;
+      color: $primary_black;
+
+      .left {
+        text-align: left;
+      }
+
+      .right {
+        text-align: right;
+      }
+    }
+
+    .dashboard_number_item {
+      display: inline-block;
+
+      font-weight: lighter;
+      font-size: 12px;
+      font-family: 'Inter-Regular';
+
+      label {
+        opacity: 0.6;
+      }
+
+      span {
+      }
+    }
+
+    .common_table_wrapper,
+    .common_responsesivetable_wrapper {
+      margin: 5px 0;
+      box-shadow: 0 15px 15px rgba(0, 0, 0, 0.05);
+
+      .status {
+        text-align: center;
+      }
+
+      .tablebody {
+        ul {
+          .cause {
+            display: inline-block;
+            padding: 10px 0;
+            width: 100%;
+
+            .title {
+              display: inline-block;
+              width: 150px;
+              vertical-align: middle;
+            }
+
+            .content {
+              display: inline-block;
+              width: 85%;
+              vertical-align: middle;
+
+              .explanation {
+                display: inline-block;
+                padding: 0 50px 0 0;
+                color: $error_red;
+                vertical-align: middle;
+                font-size: 12px;
+                width: 88%;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .productlist {
+      margin: 20px 0 50px 0;
+      position: relative;
+
+      label {
+        display: inline-block;
+        height: 40px;
+        line-height: 40px;
+        position: absolute;
+        top: 0;
+      }
+
+      ul {
+        display: inline-block;
+        font-size: 0;
+
+        li {
+          margin: 3px;
+        }
+      }
+    }
+
+    .line {
+      margin: 40px 0 0 0;
+      width: 100%;
+      height: 1px;
+      border-bottom: 1px solid #d9dfe8;
+    }
+  }
+
+  .information {
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: $background2;
+
+    h2 {
+      margin: 0;
+    }
+
+    .status {
+      label {
+        display: inline-block;
+        margin: 0 10px;
+      }
+    }
+
+    > ul {
+      margin: 20px 0 0 0;
+
+      > li {
+        display: inline-block;
+        margin: 0 15px 0 0;
+        padding: 0 45px 0 0;
+        // width: 200px;
+        height: 100%;
+        vertical-align: top;
+        font-size: 0;
+
+        &:first-child {
+          &:before {
+            width: 0;
+            margin: 0;
+          }
+        }
+
+        &:before {
+          content: '';
+          display: inline-block;
+          margin: 0 15px 0 0;
+          width: 1px;
+          //height: 100%;
+          height: 100px;
+          background-color: $grey;
+          vertical-align: top;
+        }
+
+        .content {
+          display: inline-block;
+          vertical-align: top;
+          width: 180px;
+          height: 100%;
+          //border-right: 1px solid $grey;
+
+          ul {
+            li {
+              margin: 0 0 20px 0;
+
+              label {
+                font-size: 14px;
+                color: #606f6f;
+              }
+
+              p {
+                margin: 5px 0 0 0;
+                font-size: 14px;
+                color: $primary_black;
+                overflow: auto;
+
+                strong {
+                  color: $gold;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .downloadinvoice {
+    margin: 0 0 40px 0;
+    position: relative;
+    bottom: 30px;
+  }
+
+  .selectplan {
+    margin: 0 0 80px 0;
+  }
+
+  .generaltable_wrapper,
+  .classestable_wrapper {
+    .dashboard_number_item {
+      margin: 0 10px 0 0;
+    }
+  }
+
+  .generaltable_wrapper {
+    .tableheader,
+    .tablebody {
+      > ul {
+        > li {
+          &:nth-child(1) {
+            width: 100px;
+          }
+
+          &:nth-child(2) {
+            width: 220px;
+          }
+
+          &:nth-child(3) {
+            width: 200px;
+          }
+
+          &:nth-child(4) {
+            width: 230px;
+          }
+
+          &:nth-child(5) {
+            width: 150px;
+          }
+
+          &:nth-child(6) {
+            width: 200px;
+          }
+        }
+      }
+    }
+  }
+
+  .classestable_wrapper {
+    .tableheader,
+    .tablebody {
+      > ul {
+        > li {
+          &:nth-child(1) {
+            width: 100px;
+          }
+
+          &:nth-child(2) {
+            width: 220px;
+          }
+
+          &:nth-child(3) {
+            width: 200px;
+          }
+
+          &:nth-child(4) {
+            width: 200px;
+          }
+
+          &:nth-child(5) {
+            width: 360px;
+            text-align: right;
+          }
+
+          &.rejection {
+            width: 850px;
+          }
+
+          &.unavailable {
+            color: $disabled;
+          }
+        }
+      }
+
+      .common_form_item {
+        display: inline-block;
+        width: 150px;
+        vertical-align: middle;
+      }
+    }
+  }
+
+  .researchstatus_wrapper {
+    padding: 0 0 70px 0;
+    overflow: hidden;
+
+    .maincontent {
+      margin: 0 auto;
+      width: 540px;
+      text-align: center;
+
+      .statusicon {
+        margin: 70px 0 95px 0;
+        width: 100%;
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        span {
+          display: none;
+          background-position: center;
+        }
+
+        &.done {
+          span {
+            display: inline-block;
+            width: 305px;
+            height: 278px;
+            background-image: url(../images/dashboard/research_user_done.png);
+          }
+        }
+
+        &.inprocess {
+          span {
+            display: inline-block;
+            width: 338px;
+            height: 322px;
+            background-image: url(../images/dashboard/research_user_inprocess.png);
+          }
+        }
+      }
+
+      .downloadresult {
+        margin: 0 0 35px 0;
+        color: $action_blue;
+        opacity: 0.6;
+        font-size: 14px;
+      }
+    }
+  }
+
+  .common_modal_container {
+    .causeofrejection_wrapper {
+      .el-radio__input {
+        display: inline-block;
+        margin: 5px;
+        vertical-align: top;
+      }
+
+      .el-radio__label {
+        display: inline-block;
+        width: 90%;
+        height: auto;
+        vertical-align: top;
+
+        span {
+          display: inline-block;
+          line-height: 18px;
+          cursor: pointer;
+          word-break: break-all;
+          white-space: normal;
+
+          // span {
+          // 	display: block;
+          // }
+        }
+
+        p {
+          display: block;
+          width: 100%;
+          font-size: 12px;
+          line-height: 20px;
+          word-break: break-all;
+          white-space: normal;
+        }
+      }
+
+      .el-radio-group {
+        width: 95%;
+        .el-radio {
+          margin: 10px 0;
+        }
+      }
+    }
+  }
+}

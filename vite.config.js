@@ -1,0 +1,63 @@
+import path from 'path'
+import { defineConfig } from 'vite'
+import vue from '@vitejs/plugin-vue'
+import AutoImport from 'unplugin-auto-import/vite'
+import ViteComponents from 'unplugin-vue-components/vite'
+import { AntDesignVueResolver } from 'unplugin-vue-components/resolvers'
+
+const pathSrc = path.resolve(__dirname, 'src')
+
+export default defineConfig({
+  base: './',
+  plugins: [
+    vue({
+      script: {
+        defineModel: true,
+      },
+    }),
+    AutoImport({
+      imports: ['vue', 'vuex', 'vue-router'],
+      dts: 'src/auto-import.d.ts',
+    }),
+    ViteComponents({
+      resolvers: [
+        AntDesignVueResolver({
+          importStyle: false, // css in js
+        }),
+      ],
+      dts: 'src/components.d.ts',
+    }),
+  ],
+  resolve: {
+    alias: {
+      '~/': `${pathSrc}/`,
+      '@/': `${pathSrc}/`,
+    },
+  },
+  css: {
+    preprocessorOptions: {
+      scss: {
+        api: 'modern', // or "modern"
+        // sassOptions: {
+        //   // 消除启动时对过时sass API使用的报警
+        //   silenceDeprecations: ["legacy-js-api"],
+        // },
+      },
+    },
+  },
+  define: {
+    'process.env': {},
+  },
+  server: {
+    port: 5174,
+    proxy: {
+      //api是自行设置的请求前缀，任何请求路径以/api开头的请求将被代理到对应的target目标
+      '/api': {
+        // target: "http://10.141.18.10:9009", //目标域名
+        target: 'http://localhost:9009', //目标域名
+        changeOrigin: true, //需要代理跨域
+        rewrite: (path) => path.replace(/^\/api/, ''), //路径重写，把'/api'替换为''
+      },
+    },
+  },
+})

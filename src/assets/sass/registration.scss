@@ -1,0 +1,170 @@
+@use './settings.scss' as *;
+
+.registration_form_container {
+  > h2 {
+    margin: 50px 0 0 0;
+    // width: 100%;
+    // text-align: center;
+  }
+
+  .form_wrapper {
+    margin: 0 auto;
+    width: 540px;
+
+    h2 {
+      margin: 40px 0;
+    }
+    .common_form_item {
+      margin: 0 0 20px 0;
+    }
+  }
+
+  .submit,
+  #edit-actions {
+    padding: 20px 0 80px 0;
+  }
+}
+
+.registration_information_container {
+  &.common_main_wrapper {
+    padding: 45px 0 0 0;
+  }
+
+  .wrapper {
+    > .content {
+      margin: 0 auto;
+      padding: 45px 0;
+      width: 1100px;
+
+      // >.el-row {
+      //     width: 50%;
+      // }
+
+      .form_wrapper {
+        margin: 20px 0 0 0;
+      }
+    }
+  }
+
+  .common_deposit_wrapper {
+    margin: 20px 0;
+    width: 760px;
+  }
+
+  .formitem_wrapper {
+    > .el-col {
+      margin: 0 0 10px 0;
+      box-sizing: unset;
+    }
+
+    .classtype {
+      .el-col {
+        width: 50%;
+      }
+    }
+    .selection_item {
+      position: relative;
+      &:hover {
+        .delete {
+          display: block;
+        }
+      }
+      .delete {
+        display: none;
+        padding: 12px 7px;
+        border: none;
+
+        position: absolute;
+        top: 1px;
+        right: 30px;
+        color: #c0c4cc;
+      }
+    }
+    .productsofclass {
+      box-sizing: border-box;
+
+      .classselection {
+        display: inline-block;
+        margin: 10px 0.5%;
+        width: 24%;
+      }
+
+      .common_button_item {
+        display: inline-block;
+        margin: 10px 0;
+        width: 24%;
+        vertical-align: top;
+      }
+    }
+  }
+}
+
+.registration_validation_container {
+  .common_main_wrapper {
+    margin: 0 auto;
+    width: 1100px;
+
+    .maincontent {
+      width: 50%;
+
+      .classtitle {
+        margin: 0 0 30px 0;
+        font-size: 14px;
+      }
+      .edit {
+        margin: 0 0 0 15px;
+      }
+    }
+
+    .description {
+      margin: 30px 0;
+    }
+  }
+}
+
+.registration_paymenttable_container {
+  .maincontent {
+    margin: 0 auto;
+    width: 1100px;
+
+    .common_table_wrapper {
+      padding: 30px 0 0 0;
+      border: 1px solid #e3e3e3;
+    }
+  }
+
+  .number {
+    padding: 30px 0 0 0;
+    text-align: center;
+  }
+
+  .item {
+    padding: 30px 0 0 0;
+  }
+
+  .total {
+    text-align: right;
+  }
+
+  .result {
+    padding: 30px 65px 0 0;
+    text-align: right;
+
+    .title {
+      font-size: 15px;
+      color: $third_black;
+      opacity: 0.6;
+    }
+
+    .value {
+      font-size: 20px;
+      color: $primary_black;
+    }
+  }
+
+  .paybutton_wrapper {
+    margin: 0 auto;
+    padding: 60px 0 20px 0;
+    width: 540px;
+  }
+}

@@ -1,0 +1,6 @@
+node_modules
+dist
+static
+old
+yarn.lock
+package-lock.json
