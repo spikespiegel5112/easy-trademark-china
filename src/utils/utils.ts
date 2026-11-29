@@ -16,8 +16,15 @@ const _utils = {
   $getLightBlubImageUrlByColor(color: string) {
     return _utils.$getImageUrl(`/src/assets/lightbulb-${color}@2x.png`)
   },
-  $getImageUrl(url: string) {
-    return new URL(url, import.meta.url).href
+  $getImageUrl(path: string) {
+    const images = import.meta.glob('/src/assets/**/*.{png,jpg,jpeg,webp}', {
+      eager: true,
+      import: 'default',
+      query: '?url',
+    }) as Record<string, string>
+    const url = images[path]
+    if (!url) throw new Error(`图片未找到：${path}`)
+    return url
   },
   $objectToUrlString: (query: DAMNU_ENABLE) => {
     let result = ''
