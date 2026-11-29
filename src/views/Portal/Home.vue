@@ -378,7 +378,7 @@ onBeforeUnmount(() => {})
   height: 100vh;
   min-height: 100vh;
   background-color: #05061c;
-  background-image: url('@/assets/login_bg.png');
+
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -453,10 +453,8 @@ onBeforeUnmount(() => {})
                     border-right: 1px solid #ccc;
                   }
                   .username {
-                    background-image: url('@/assets/login_username.png');
                   }
                   .password {
-                    background-image: url('@/assets/login_password.png');
                   }
                 }
                 .ant-input {

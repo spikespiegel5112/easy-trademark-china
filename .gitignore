@@ -3,6 +3,7 @@ node_modules/
 trash/
 old/
 misc/
+dist/
 backend/util/database.js
 npm-debug.log*
 yarn-debug.log*

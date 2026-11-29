@@ -121,7 +121,6 @@ const getUserInfoPromise = () => {
 }
 
 try {
-  await getUserInfoPromise()
   app.use(router)
 } catch (error) {
   app.use(router)

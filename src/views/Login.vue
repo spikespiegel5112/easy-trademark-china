@@ -4,17 +4,9 @@
     <div class="main">
       <div class="content">
         <label for="">欢迎登录</label>
-        <a-form
-          ref="formDataRef"
-          :model="state.formData"
-          autocomplete="off"
-          :rules="rules"
-        >
+        <a-form ref="formDataRef" :model="state.formData" autocomplete="off" :rules="rules">
           <a-form-item name="username" label="">
-            <a-input
-              v-model:value="state.formData.username"
-              placeholder="请输入帐号"
-            >
+            <a-input v-model:value="state.formData.username" placeholder="请输入帐号">
               <template #prefix>
                 <span class="username"></span>
               </template>
@@ -58,102 +50,102 @@ import {
   ComponentInternalInstance,
   ref,
   nextTick,
-} from "vue";
-import type { Rule } from "ant-design-vue/es/form";
+} from 'vue'
+import type { Rule } from 'ant-design-vue/es/form'
 
-import { authLoginRequest, sysSysUserResetPasswordRequest } from "@/api/auth";
-import getUserInfoPromise from "@/utils/permission";
+import { authLoginRequest, sysSysUserResetPasswordRequest } from '@/api/auth'
+import getUserInfoPromise from '@/utils/permission'
 
-const currentInstance = getCurrentInstance() as ComponentInternalInstance;
-const global = currentInstance.appContext.config.globalProperties;
+const currentInstance = getCurrentInstance() as ComponentInternalInstance
+const global = currentInstance.appContext.config.globalProperties
 
-const formDataRef = ref();
+const formDataRef = ref()
 
 const state = reactive({
   visible: false,
   loading: false,
   formData: {
-    password: "string",
+    password: 'string',
     seconds: 30,
-    username: "user4",
+    username: 'user4',
   },
-});
+})
 
 const rules: Record<string, Rule[]> = {
   username: [
     {
       required: true,
-      message: "请输入用户名",
-      trigger: "change",
+      message: '请输入用户名',
+      trigger: 'change',
     },
   ],
   password: [
     {
       required: true,
-      message: "请输入密码",
-      trigger: "change",
+      message: '请输入密码',
+      trigger: 'change',
     },
   ],
   seconds: [
     {
       required: true,
-      message: "请输入验证码",
-      trigger: "change",
+      message: '请输入验证码',
+      trigger: 'change',
     },
   ],
-};
+}
 
-const handleCancelResetPassword = () => {};
+const handleCancelResetPassword = () => {}
 
 const handleLogin = (event: any) => {
-  event.preventDefault();
+  event.preventDefault()
   formDataRef.value
     .validate()
     .then((response: any) => {
-      submitLogin();
+      submitLogin()
     })
     .catch((error: any) => {
-      console.log(error);
-    });
-};
+      console.log(error)
+    })
+}
 
 const submitLogin = () => {
-  state.loading = true;
+  state.loading = true
   authLoginRequest(state.formData)
     .then(async (response: any) => {
-      localStorage.setItem("token", response.data);
-      global.$store.commit("app/clearUserInfo");
-      await getUserInfoPromise();
-      global.$message.success("登录成功");
+      localStorage.setItem('token', response.data)
+      global.$store.commit('app/clearUserInfo')
+      await getUserInfoPromise()
+      global.$message.success('登录成功')
       setTimeout(() => {
         global.$router.push({
-          path: "/Dashboard",
-        });
-      }, 500);
+          path: '/Dashboard',
+        })
+      }, 500)
       setTimeout(() => {
-        state.loading = false;
-      }, 2000);
+        state.loading = false
+      }, 2000)
     })
     .catch((error: any) => {
-      global.$message.error(error.message);
-      console.log(error);
-      state.loading = false;
-    });
-};
+      global.$message.error(error.message)
+      console.log(error)
+      state.loading = false
+    })
+}
 
 const init = async () => {
   setTimeout(() => {
     // 火狐需要等待一会儿才能获取dom
-    const lineScaleEl: HTMLElement = document.getElementById("line-scale");
-    lineScaleEl.style.display = "none";
-  }, 100);
-};
+    const lineScaleEl: HTMLElement = document.getElementById('line-scale')
+    lineScaleEl.style.display = 'none'
+  }, 100)
+}
 
 onMounted(async () => {
-  init();
-});
+  init()
+})
 
-onBeforeUnmount(() => {});
+onBeforeUnmount(() => {})
 </script>
 
 <style scoped lang="scss">
@@ -162,7 +154,6 @@ onBeforeUnmount(() => {});
   height: 100vh;
   min-height: 100vh;
   background-color: #05061c;
-  background-image: url("@/assets/login_bg.png");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -237,10 +228,8 @@ onBeforeUnmount(() => {});
                     border-right: 1px solid #ccc;
                   }
                   .username {
-                    background-image: url("@/assets/login_username.png");
                   }
                   .password {
-                    background-image: url("@/assets/login_password.png");
                   }
                 }
                 .ant-input {
