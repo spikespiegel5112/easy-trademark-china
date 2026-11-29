@@ -271,13 +271,11 @@ const init = () => {
 
   const swiper = new Swiper('.registration_choosepackage_container .swiper-container', {
     slidesPerView: 'auto',
+    centeredSlides: true,
     breakpoints: {
-      768: {
-        centeredSlides: true,
-      },
+      768: {},
     },
   })
-  console.log('Swiper initialized:', swiper)
 }
 
 onMounted(async () => {
